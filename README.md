@@ -11,13 +11,13 @@ A non-contact, real-time heart rate estimation system using **Remote Photoplethy
 
 ---
 
-## 📸 Demo
+##  Demo
 
 ![Application Screenshot](./assets/demo_screenshot.png)
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 * **Real-Time Tracking:** Utilizes **MediaPipe FaceMesh** for robust ROI (Region of Interest) tracking on the forehead and both cheeks, including temporal smoothing to reduce jitter noise.
 * **Dual Algorithms:**
@@ -32,7 +32,7 @@ A non-contact, real-time heart rate estimation system using **Remote Photoplethy
 
 ---
 
-## 🧠 Methodology & Physics
+##  Methodology & Physics
 
 ### 1. The Principle (rPPG)
 Blood contains hemoglobin, which absorbs light. As the heart pumps (systole), blood volume in facial tissue increases, causing a minute decrease in reflected light intensity. During relaxation (diastole), volume decreases, and intensity increases. This system detects these sub-pixel color changes invisible to the naked eye.
@@ -51,7 +51,7 @@ A robust algorithm designed to mitigate motion noise. It assumes specular reflec
 
 ---
 
-## 🛠️ Software Architecture
+##  Software Architecture
 
 The project follows a modular, object-oriented design pattern to ensure scalability and separation of concerns:
 
@@ -65,7 +65,7 @@ The project follows a modular, object-oriented design pattern to ensure scalabil
 
 ---
 
-## ▶️ Getting Started
+##  Getting Started
 
 Requires Python 3.12 and a webcam.
 
