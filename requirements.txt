@@ -1,0 +1,4 @@
+mediapipe==0.10.14        # brings opencv-contrib-python; do not also install opencv-python
+protobuf>=4.25,<5         # mediapipe 0.10.x breaks on protobuf 5+ (GetPrototype error)
+numpy==2.2.6
+scipy==1.16.3
